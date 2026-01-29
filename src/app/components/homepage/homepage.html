@@ -1,0 +1,31 @@
+<!-- <app-navbar></app-navbar> -->
+<div class="fondo-container m-0">
+  <div class="container d-flex flex-column justify-content-center align-items-center text-center pt-5">
+    <div class="card ">
+      <div class="title m-3">
+        <img class="foto-circular" src="/Eggyfh.png" alt="foto-perfil">
+        <h1>Hola soy {{name()}}.</h1>
+      </div>
+      <div class="text">
+        <h2>Bienvenido a InvesTrader</h2>
+        <h5>Aquí no vendemos sueños ni prometemos atajos. Construimos conocimiento.</h5>
+        <h5>Ya sea que llegues con tu primera pregunta sobre qué es un ETF o con años de experiencia, buscando refinar
+          tu
+          estrategia,
+          este es tu espacio para aprender con claridad, sin tecnicismos innecesarios y con el respaldo de quienes
+          entendemos que
+          invertir bien empieza por entender bien.
+        </h5>
+        <h5>Tu viaje financiero merece bases sólidas. Empecemos juntos.</h5>
+      </div>
+      <div>
+        <button class="mb-5" (click)="getStart()" mat-raised-button mat-raised>
+          <div class="d-flex flex-row align-items-center">
+            <mat-icon>rocket_launch</mat-icon>
+            Empecemos
+          </div>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
